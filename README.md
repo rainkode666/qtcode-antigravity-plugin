@@ -9,10 +9,11 @@ Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French*
 - **Remote MCP Server (`qtcode`):** Connects to `https://qtcode.io/mcp` using OAuth 2.1 (no API keys to copy). Supports interactive MCP App views (`ui://qtcode/codes`).
 - **Skill (`qtcode`):** Guides the agent through creating dynamic codes, checking Google Web Risk link safety, updating live destinations safely, reading anonymous analytics, and drafting Studio designs.
 
-## Tools
+## Tools (10)
 
 | Tool | Type | Description |
 | --- | --- | --- |
+| `import_codes` | Write | Batch-import 1 to 25 links at once; auto-expands short links from Bitly and 7 other QR services, skips duplicates, and screens every URL |
 | `list_codes` | Read | List all your QR codes with short links, destinations, safety status, and 30-day scans |
 | `create_code` | Write | Create a new dynamic QR code (up to 5 free AI codes on Free, unlimited on Pro) |
 | `change_destination` | Write | Update where a printed QR code redirects on the next scan (unlimited on Pro) |
@@ -32,6 +33,7 @@ Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French*
 ## Links
 
 - Website (EN / FR): [https://qtcode.io](https://qtcode.io) · [https://qtcode.io/fr/](https://qtcode.io/fr/)
+- Antigravity & Gemini Guide: [https://qtcode.io/antigravity](https://qtcode.io/antigravity) · [https://qtcode.io/fr/antigravity](https://qtcode.io/fr/antigravity)
 - Docs: [https://qtcode.io/docs](https://qtcode.io/docs)
 - Privacy Policy: [https://qtcode.io/privacy](https://qtcode.io/privacy)
 - Terms of Service: [https://qtcode.io/terms](https://qtcode.io/terms)
