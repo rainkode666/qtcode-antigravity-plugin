@@ -1,0 +1,18 @@
+{
+  "name": "qtcode",
+  "displayName": "QTcode",
+  "version": "1.0.0",
+  "description": "Create dynamic and animated QR codes, update destinations anytime without reprinting, draft Studio designs, and read privacy-first scan analytics.",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "QTcode",
+    "url": "https://qtcode.io"
+  },
+  "homepage": "https://qtcode.io",
+  "repository": "https://github.com/rainkode666/qtcode-antigravity-plugin",
+  "suggestedPrompts": [
+    "Create a dynamic QR code for my website and show me its short link",
+    "Check my QR code scan analytics for the last 30 days",
+    "Update my printed menu QR code to point to our new seasonal page"
+  ]
+}

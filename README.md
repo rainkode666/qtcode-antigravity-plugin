@@ -1,0 +1,38 @@
+# QTcode Plugin for Google Antigravity
+
+Create dynamic and animated QR codes, update where printed codes point without reprinting, draft Studio designs, and read anonymous scan analytics directly inside **Google Antigravity** via QTcode's remote Streamable HTTP MCP server (`https://qtcode.io/mcp`).
+
+Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French** ([qtcode.io/fr/](https://qtcode.io/fr/)).
+
+## What's Included
+
+- **Remote MCP Server (`qtcode`):** Connects to `https://qtcode.io/mcp` using OAuth 2.1 (no API keys to copy). Supports interactive MCP App views (`ui://qtcode/codes`).
+- **Skill (`qtcode`):** Guides the agent through creating dynamic codes, checking Google Web Risk link safety, updating live destinations safely, reading anonymous analytics, and drafting Studio designs.
+
+## Tools
+
+| Tool | Type | Description |
+| --- | --- | --- |
+| `list_codes` | Read | List all your QR codes with short links, destinations, safety status, and 30-day scans |
+| `create_code` | Write | Create a new dynamic QR code (up to 5 free AI codes on Free, unlimited on Pro) |
+| `change_destination` | Write | Update where a printed QR code redirects on the next scan (unlimited on Pro) |
+| `rename_code` | Write | Rename a code internally without changing its QR image or short link |
+| `get_analytics` | Read | Period-over-period scan report, peak day/hour, countries, devices, and share channels |
+| `get_scan_stats` | Read | Daily scan counts, countries, device types, and channels |
+| `list_styles` | Read | Browse catalog motion styles |
+| `create_design` | Pro | Draft a 9:16 story, 21:9 banner, or print layout around your QR code in QTcode Studio |
+| `list_designs` | Read | List your saved Studio designs with direct export links |
+
+## Safety & Privacy
+
+- Scans are strictly anonymous (no IP addresses, no cookies, no ads, no trackers — Québec Law 25 compliant).
+- AI connectors can never delete codes, access billing details, or modify account credentials.
+- Revoke access anytime at [qtcode.io/dashboard/profile](https://qtcode.io/dashboard/profile).
+
+## Links
+
+- Website (EN / FR): [https://qtcode.io](https://qtcode.io) · [https://qtcode.io/fr/](https://qtcode.io/fr/)
+- Docs: [https://qtcode.io/docs](https://qtcode.io/docs)
+- Privacy Policy: [https://qtcode.io/privacy](https://qtcode.io/privacy)
+- Terms of Service: [https://qtcode.io/terms](https://qtcode.io/terms)
+- MCP Server Card: [https://qtcode.io/.well-known/mcp/server-card.json](https://qtcode.io/.well-known/mcp/server-card.json)
