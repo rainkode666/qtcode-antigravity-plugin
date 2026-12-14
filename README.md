@@ -1,5 +1,7 @@
 # QTcode Plugin for Google Antigravity
 
+[![mcptry](https://mcptry.com/badge/io.qtcode/qtcode)](https://mcptry.com/servers/io.qtcode/qtcode)
+
 Create dynamic and animated QR codes, update where printed codes point without reprinting, draft Studio designs, and read anonymous scan analytics directly inside **Google Antigravity** via QTcode's remote Streamable HTTP MCP server (`https://qtcode.io/mcp`).
 
 Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French** ([qtcode.io/fr/](https://qtcode.io/fr/)).
@@ -38,3 +40,4 @@ Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French*
 - Privacy Policy: [https://qtcode.io/privacy](https://qtcode.io/privacy)
 - Terms of Service: [https://qtcode.io/terms](https://qtcode.io/terms)
 - MCP Server Card: [https://qtcode.io/.well-known/mcp/server-card.json](https://qtcode.io/.well-known/mcp/server-card.json)
+- Verified MCP Status (mcptry): [https://mcptry.com/servers/io.qtcode/qtcode](https://mcptry.com/servers/io.qtcode/qtcode)
