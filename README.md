@@ -7,7 +7,7 @@ Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French*
 ## What's Included
 
 - **Remote MCP Server (`qtcode`):** Connects to `https://qtcode.io/mcp` using OAuth 2.1 (no API keys to copy). Supports interactive MCP App views (`ui://qtcode/codes`).
-- **Skill (`qtcode`):** Guides the agent through creating dynamic codes, checking Google Web Risk link safety, updating live destinations safely, reading anonymous analytics, and drafting Studio designs.
+- **Skill (`qtcode`):** Guides the agent through creating dynamic codes, batch-importing Bitly/competitor links, checking Google Web Risk link safety, updating live destinations safely, reading anonymous analytics, and art-directing full Studio 2.2 designs (18 backdrops, 20 gradients, 9 patterns, 31 exportable animated Catalog Scenes, 12 display fonts, full QR styling & custom HTTPS background images).
 
 ## Tools (10)
 
@@ -21,7 +21,7 @@ Available natively in **English** ([qtcode.io](https://qtcode.io)) and **French*
 | `get_analytics` | Read | Period-over-period scan report, peak day/hour, countries, devices, and share channels |
 | `get_scan_stats` | Read | Daily scan counts, countries, device types, and channels |
 | `list_styles` | Read | Browse catalog motion styles |
-| `create_design` | Pro | Draft a 9:16 story, 21:9 banner, or print layout around your QR code in QTcode Studio |
+| `create_design` | Pro | Art-direct a full Studio 2.2 design (18 backdrops, 20 gradients, 9 patterns, embedded Catalog Scene, 12 display fonts, QR styling & custom `background_image_url`) ready for PNG, 300 dpi PDF, GIF & 1080p MP4 export |
 | `list_designs` | Read | List your saved Studio designs with direct export links |
 
 ## Safety & Privacy

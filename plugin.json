@@ -1,8 +1,8 @@
 {
   "name": "qtcode",
   "displayName": "QTcode",
-  "version": "1.0.0",
-  "description": "Create dynamic and animated QR codes, update destinations anytime without reprinting, draft Studio designs, and read privacy-first scan analytics.",
+  "version": "1.1.0",
+  "description": "Create dynamic and animated QR codes, batch-import Bitly or competitor links, update destinations anytime without reprinting, art-direct Studio 2.2 designs, and read privacy-first scan analytics.",
   "logo": "assets/logo.png",
   "author": {
     "name": "QTcode",
