@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.qtcode/qtcode",
+  "title": "QTcode",
+  "description": "Dynamic & animated QR codes, Studio 2.2 designs, Bitly migration, and anonymous scan analytics.",
+  "websiteUrl": "https://qtcode.io",
+  "repository": {
+    "url": "https://github.com/rainkode666/qtcode-antigravity-plugin",
+    "source": "github"
+  },
+  "version": "1.1.0",
+  "icons": [
+    {
+      "src": "https://qtcode.io/brand/qt-monogram.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://qtcode.io/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://qtcode.io/mcp"
+    }
+  ]
+}
